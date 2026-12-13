@@ -34,12 +34,13 @@ nav li { margin-top: 0; margin-bottom: 0;
 	   display: inline;
        padding: .25em;
 }
+table { border-spacing: 1.5em .55em; margin-bottom: 15px; }
 nav a { text-decoration: none; }
 nav a { background-color: transparent; }
 nav a:link { color: #330000; }
 nav a:visited { color: #805030; }
 nav a:hover { color: #3F4632; }
-
+nav ul {line-height:1.4;}
 
 main { background-color: #FFFFCC;
           padding: 1px 20px 20px 20px;   
@@ -62,6 +63,8 @@ footer { background-color: #FFFFCC;
 	   font-size: small;
 	   font-style: italic;
 }
+
+ul { line-height: 2; }
 
 
 @media (min-width: 800px) {
