@@ -81,3 +81,7 @@ ul { line-height: 2; }
   nav  ul { flex-direction: column;  }
   h1 { font-size: 3.5em; padding-left: 120px;}
 }	  
+
+@media (width > 1200px) {
+	main img.home-portrait { max-width: min(100%, 30vw); }
+}
